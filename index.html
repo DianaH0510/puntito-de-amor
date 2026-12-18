@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7fc">
+  <meta name="description" content="Pequeñas figuras de crochet hechas a mano con mucho cariño. Conoce el mundo de Puntito de Amor.">
+  <title>Puntito de Amor | Crochet hecho con cariño</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" data-goto="inicio" aria-label="Puntito de Amor, inicio">
+      <span class="brand-mark" aria-hidden="true">✿</span>
+      <span class="brand-name">puntito <em>de amor</em></span>
+    </a>
+    <nav class="tabs" role="tablist" aria-label="Secciones del sitio">
+      <button class="tab is-active" id="tab-inicio" role="tab" aria-selected="true" aria-controls="panel-inicio" data-panel="inicio">Inicio</button>
+      <button class="tab" id="tab-galeria" role="tab" aria-selected="false" aria-controls="panel-galeria" data-panel="galeria" tabindex="-1">Galería</button>
+      <button class="tab" id="tab-colecciones" role="tab" aria-selected="false" aria-controls="panel-colecciones" data-panel="colecciones" tabindex="-1">Colecciones</button>
+      <button class="tab" id="tab-historia" role="tab" aria-selected="false" aria-controls="panel-historia" data-panel="historia" tabindex="-1">Mi historia</button>
+      <button class="tab" id="tab-cuidados" role="tab" aria-selected="false" aria-controls="panel-cuidados" data-panel="cuidados" tabindex="-1">Cuidados</button>
+    </nav>
+    <span class="header-note"><span class="tiny-heart">♥</span> Hecho a mano, puntada a puntada</span>
+  </header>
+
+  <main>
+    <section class="page-panel is-visible" id="panel-inicio" role="tabpanel" aria-labelledby="tab-inicio">
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> Un rinconcito tejido con amor</span>
+          <h1>Pequeñas figuras,<br><span>grandes sonrisas.</span></h1>
+          <p class="hero-text">Cada puntada cuenta una historia. Descubre personajes únicos, tejidos a mano para llenar de ternura cualquier rinconcito.</p>
+          <button class="button button-primary" data-goto="galeria">Explorar las figuras <span aria-hidden="true">↗</span></button>
+          <div class="hero-footnote"><span class="sparkle">✳</span> Piezas artesanales, cada una irrepetible</div>
+        </div>
+        <div class="hero-art">
+          <div class="hero-blob"></div>
+          <img class="hero-photo" src="https://images.unsplash.com/photo-1753370474846-afc7a13defc4?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Conejito tejido a mano con gorrito y mochila" fetchpriority="high">
+          <div class="floating-note"><span class="note-icon">♡</span><span>Tejido con<br>mucho cariño</span></div>
+          <span class="hero-sticker" aria-hidden="true">hecho<br>con amor</span>
+          <span class="decor decor-one" aria-hidden="true">✿</span>
+          <span class="decor decor-two" aria-hidden="true">✧</span>
+        </div>
+      </div>
+      <div class="welcome-strip">
+        <span class="strip-flower" aria-hidden="true">✿</span>
+        <p>Un mundo suave, colorido y tejido <strong>solo para hacerte sonreír.</strong></p>
+        <button class="text-link" data-goto="historia">Conoce este rinconcito <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="home-feature">
+        <div>
+          <span class="eyebrow">Un adelanto de nuestro mundo</span>
+          <h2>Caritas que enamoran</h2>
+        </div>
+        <button class="text-link" data-goto="galeria">Ver toda la galería <span aria-hidden="true">→</span></button>
+        <div class="feature-pictures">
+          <button class="feature-card" data-image="https://images.unsplash.com/photo-1686151271777-12efa81f65e0?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" data-title="Amigos del bosque" aria-label="Ver Amigos del bosque">
+            <img src="https://images.unsplash.com/photo-1686151271777-12efa81f65e0?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Tres figuras de crochet hechas a mano" loading="lazy">
+            <span>Amigos del bosque <span aria-hidden="true">↗</span></span>
+          </button>
+          <button class="feature-card" data-image="https://images.unsplash.com/photo-1753370241583-82d8c84f0c6e?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" data-title="Dulces compañeros" aria-label="Ver Dulces compañeros">
+            <img src="https://images.unsplash.com/photo-1753370241583-82d8c84f0c6e?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Conejito tejido a mano junto a flores" loading="lazy">
+            <span>Dulces compañeros <span aria-hidden="true">↗</span></span>
+          </button>
+          <button class="feature-card" data-image="https://images.unsplash.com/photo-1753370241739-1d53df4fe604?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" data-title="Pequeños soñadores" aria-label="Ver Pequeños soñadores">
+            <img src="https://images.unsplash.com/photo-1753370241739-1d53df4fe604?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Conejito amigurumi con su zanahoria" loading="lazy">
+            <span>Pequeños soñadores <span aria-hidden="true">↗</span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-panel content-panel" id="panel-galeria" role="tabpanel" aria-labelledby="tab-galeria" hidden>
+      <div class="section-heading">
+        <span class="eyebrow">Nuestra pequeña colección</span>
+        <h1>Galería de <span>ternuritas</span></h1>
+        <p>Un paseo entre personajes tejidos con paciencia, imaginación y mucho amor.</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="Filtrar figuras por categoría">
+        <button class="filter-chip is-selected" data-filter="todos" aria-pressed="true">Todas las figuras</button>
+        <button class="filter-chip" data-filter="animales" aria-pressed="false">Animalitos</button>
+        <button class="filter-chip" data-filter="fantasia" aria-pressed="false">Fantasía</button>
+        <button class="filter-chip" data-filter="companeros" aria-pressed="false">Compañeritos</button>
+      </div>
+      <div class="gallery-grid">
+        <button class="gallery-card" data-category="animales" data-image="https://images.unsplash.com/photo-1686151271777-12efa81f65e0?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" data-title="Amigos de algodón" data-description="Un grupo de amiguitos de crochet, suaves y llenos de personalidad.">
+          <span class="gallery-image"><img src="https://images.unsplash.com/photo-1686151271777-12efa81f65e0?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Tres animalitos de crochet tejidos a mano" loading="lazy"><span class="image-zoom" aria-hidden="true">↗</span></span>
+          <span class="gallery-caption"><span><strong>Amigos de algodón</strong><small>Animalitos · colección artesanal</small></span><span class="caption-heart">♡</span></span>
+        </button>
+        <button class="gallery-card" data-category="fantasia" data-image="https://images.unsplash.com/photo-1753370474846-afc7a13defc4?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" data-title="Conejito aventurero" data-description="Un conejito con mochila, listo para vivir una aventura.">
+          <span class="gallery-image"><img src="https://images.unsplash.com/photo-1753370474846-afc7a13defc4?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Conejito de crochet con gorro rojo y mochila" loading="lazy"><span class="image-zoom" aria-hidden="true">↗</span></span>
+          <span class="gallery-caption"><span><strong>Conejito aventurero</strong><small>Fantasía · listo para explorar</small></span><span class="caption-heart">♡</span></span>
+        </button>
+        <button class="gallery-card" data-category="companeros" data-image="https://images.unsplash.com/photo-1753370241583-82d8c84f0c6e?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" data-title="Conejito entre flores" data-description="Un conejito tejido a mano en una escena alegre y llena de flores.">
+          <span class="gallery-image"><img src="https://images.unsplash.com/photo-1753370241583-82d8c84f0c6e?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Conejito de crochet junto a flores amarillas" loading="lazy"><span class="image-zoom" aria-hidden="true">↗</span></span>
+          <span class="gallery-caption"><span><strong>Conejito entre flores</strong><small>Compañeritos · suave y tierno</small></span><span class="caption-heart">♡</span></span>
+        </button>
+        <button class="gallery-card" data-category="animales" data-image="https://images.unsplash.com/photo-1753370241739-1d53df4fe604?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" data-title="Conejito con zanahoria" data-description="Una figura de crochet con un pequeño detalle hecho para sonreír.">
+          <span class="gallery-image"><img src="https://images.unsplash.com/photo-1753370241739-1d53df4fe604?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Conejito amigurumi que sostiene una zanahoria" loading="lazy"><span class="image-zoom" aria-hidden="true">↗</span></span>
+          <span class="gallery-caption"><span><strong>Conejito con zanahoria</strong><small>Animalitos · un detalle especial</small></span><span class="caption-heart">♡</span></span>
+        </button>
+        <button class="gallery-card" data-category="fantasia" data-image="https://images.unsplash.com/photo-1686151271777-12efa81f65e0?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" data-title="Pequeños soñadores" data-description="Personajes de crochet hechos a mano para imaginar historias bonitas.">
+          <span class="gallery-image"><img src="https://images.unsplash.com/photo-1686151271777-12efa81f65e0?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Figuras artesanales de crochet en tonos suaves" loading="lazy"><span class="image-zoom" aria-hidden="true">↗</span></span>
+          <span class="gallery-caption"><span><strong>Pequeños soñadores</strong><small>Fantasía · cuentos de algodón</small></span><span class="caption-heart">♡</span></span>
+        </button>
+        <button class="gallery-card" data-category="companeros" data-image="https://images.unsplash.com/photo-1753370474846-afc7a13defc4?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" data-title="Amiguito de paseo" data-description="Un compañero tejido para acompañar nuevas aventuras.">
+          <span class="gallery-image"><img src="https://images.unsplash.com/photo-1753370474846-afc7a13defc4?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Amiguito de crochet listo para salir de paseo" loading="lazy"><span class="image-zoom" aria-hidden="true">↗</span></span>
+          <span class="gallery-caption"><span><strong>Amiguito de paseo</strong><small>Compañeritos · siempre cerquita</small></span><span class="caption-heart">♡</span></span>
+        </button>
+        <button class="gallery-card" data-category="animales" data-image="https://images.unsplash.com/photo-1779433755935-991480f06b98?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" data-title="Pingüinitos de colores" data-description="Una pandilla de pingüinitos tejidos a mano, cada uno con su propio color.">
+          <span class="gallery-image"><img src="https://images.unsplash.com/photo-1779433755935-991480f06b98?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Cinco pingüinos de crochet de distintos colores" loading="lazy"><span class="image-zoom" aria-hidden="true">↗</span></span>
+          <span class="gallery-caption"><span><strong>Pingüinitos de colores</strong><small>Animalitos · una alegre pandilla</small></span><span class="caption-heart">♡</span></span>
+        </button>
+        <button class="gallery-card" data-category="companeros" data-image="https://images.unsplash.com/photo-1752154969863-eaa74eaad97f?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" data-title="Ositos para llevar" data-description="Pequeños ositos tejidos a mano para acompañarte donde vayas.">
+          <span class="gallery-image"><img src="https://images.unsplash.com/photo-1752154969863-eaa74eaad97f?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Pequeños ositos de crochet hechos a mano" loading="lazy"><span class="image-zoom" aria-hidden="true">↗</span></span>
+          <span class="gallery-caption"><span><strong>Ositos para llevar</strong><small>Compañeritos · pequeños detalles</small></span><span class="caption-heart">♡</span></span>
+        </button>
+        <button class="gallery-card" data-category="fantasia" data-image="https://images.unsplash.com/photo-1775484105454-c3438965c470?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" data-title="Conejita de overol" data-description="Una conejita de crochet con overol y gorrito, lista para jugar.">
+          <span class="gallery-image"><img src="https://images.unsplash.com/photo-1775484105454-c3438965c470?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Conejita amigurumi con overol y gorro" loading="lazy"><span class="image-zoom" aria-hidden="true">↗</span></span>
+          <span class="gallery-caption"><span><strong>Conejita de overol</strong><small>Fantasía · lista para jugar</small></span><span class="caption-heart">♡</span></span>
+        </button>
+        <button class="gallery-card" data-category="companeros" data-image="https://images.unsplash.com/photo-1758199920346-f2759cbc3df4?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" data-title="Conejito de gorrito verde" data-description="Un tierno conejito de crochet, acompañado con mucho cariño.">
+          <span class="gallery-image"><img src="https://images.unsplash.com/photo-1758199920346-f2759cbc3df4?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Conejito de crochet con un gorro verde" loading="lazy"><span class="image-zoom" aria-hidden="true">↗</span></span>
+          <span class="gallery-caption"><span><strong>Conejito de gorrito verde</strong><small>Compañeritos · suaves abrazos</small></span><span class="caption-heart">♡</span></span>
+        </button>
+        <button class="gallery-card" data-category="animales" data-image="https://images.pexels.com/photos/38724016/pexels-photo-38724016.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" data-title="Gatito color mandarina" data-description="Un gatito amigurumi tejido a mano, lleno de color y personalidad.">
+          <span class="gallery-image"><img src="https://images.pexels.com/photos/38724016/pexels-photo-38724016.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" alt="Gatito naranja de crochet tejido a mano" loading="lazy"><span class="image-zoom" aria-hidden="true">↗</span></span>
+          <span class="gallery-caption"><span><strong>Gatito color mandarina</strong><small>Animalitos · pura personalidad</small></span><span class="caption-heart">♡</span></span>
+        </button>
+        <button class="gallery-card" data-category="animales" data-image="https://images.pexels.com/photos/38718821/pexels-photo-38718821.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" data-title="Amigos de muchos colores" data-description="Una colección de animalitos tejidos en muchos colores y formas.">
+          <span class="gallery-image"><img src="https://images.pexels.com/photos/38718821/pexels-photo-38718821.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" alt="Colección colorida de animalitos de crochet" loading="lazy"><span class="image-zoom" aria-hidden="true">↗</span></span>
+          <span class="gallery-caption"><span><strong>Amigos de muchos colores</strong><small>Animalitos · colección alegre</small></span><span class="caption-heart">♡</span></span>
+        </button>
+        <button class="gallery-card" data-category="companeros" data-image="https://images.pexels.com/photos/36619681/pexels-photo-36619681.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" data-title="Conejito amarillo" data-description="Un conejito amarillo tejido con un lindo detalle de volantes.">
+          <span class="gallery-image"><img src="https://images.pexels.com/photos/36619681/pexels-photo-36619681.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" alt="Conejito amarillo tejido a crochet con ropa verde" loading="lazy"><span class="image-zoom" aria-hidden="true">↗</span></span>
+          <span class="gallery-caption"><span><strong>Conejito amarillo</strong><small>Compañeritos · un toque de sol</small></span><span class="caption-heart">♡</span></span>
+        </button>
+        <button class="gallery-card" data-category="companeros" data-image="https://images.pexels.com/photos/36619686/pexels-photo-36619686.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" data-title="Osito y su mini amigo" data-description="Un osito de crochet que lleva consigo un pequeño compañero.">
+          <span class="gallery-image"><img src="https://images.pexels.com/photos/36619686/pexels-photo-36619686.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" alt="Osito de crochet con un pequeño osito en sus brazos" loading="lazy"><span class="image-zoom" aria-hidden="true">↗</span></span>
+          <span class="gallery-caption"><span><strong>Osito y su mini amigo</strong><small>Compañeritos · siempre en pareja</small></span><span class="caption-heart">♡</span></span>
+        </button>
+      </div>
+      <p class="gallery-note"><span aria-hidden="true">✿</span> Cada pieza es única y puede tener pequeñas variaciones al estar hecha a mano.</p>
+    </section>
+
+    <section class="page-panel content-panel" id="panel-colecciones" role="tabpanel" aria-labelledby="tab-colecciones" hidden>
+      <div class="section-heading">
+        <span class="eyebrow">Un universo de hilitos</span>
+        <h1>Pequeñas <span>colecciones</span></h1>
+        <p>Cada grupo tiene su propia magia. ¿Cuál se parece más a ti?</p>
+      </div>
+      <div class="collection-grid">
+        <button class="collection-card collection-wide" data-goto="galeria">
+          <img src="https://images.unsplash.com/photo-1779433755935-991480f06b98?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Pingüinitos de crochet de muchos colores" loading="lazy">
+          <span class="collection-overlay"><small>01 · aventuras pequeñas</small><strong>Amigos del bosque</strong><span>Animalitos y criaturas de cuento <b>Explorar colección →</b></span></span>
+        </button>
+        <button class="collection-card" data-goto="galeria">
+          <img src="https://images.unsplash.com/photo-1753370241583-82d8c84f0c6e?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Conejito de crochet junto a flores" loading="lazy">
+          <span class="collection-overlay"><small>02 · abrazos suaves</small><strong>Compañeritos</strong><span>Amigos para todos los días <b>Ver figuras →</b></span></span>
+        </button>
+        <button class="collection-card" data-goto="galeria">
+          <img src="https://images.pexels.com/photos/36619686/pexels-photo-36619686.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Osito de crochet con un pequeño osito" loading="lazy">
+          <span class="collection-overlay"><small>03 · un poco de magia</small><strong>Hora de soñar</strong><span>Personajes salidos de un cuento <b>Ver figuras →</b></span></span>
+        </button>
+      </div>
+      <div class="collection-footer"><span>✧</span> Nuevas historias van apareciendo entre nuestros hilitos.</div>
+    </section>
+
+    <section class="page-panel content-panel" id="panel-historia" role="tabpanel" aria-labelledby="tab-historia" hidden>
+      <div class="story-layout">
+        <div class="story-image-wrap">
+          <img src="https://images.unsplash.com/photo-1753370474846-afc7a13defc4?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Conejito tejido a mano con gorrito y mochila" loading="lazy">
+          <span class="story-stamp">hecho a<br>mano ♡</span>
+          <span class="story-flower" aria-hidden="true">✿</span>
+        </div>
+        <div class="story-copy">
+          <span class="eyebrow">Detrás de cada puntada</span>
+          <h1>Una historia tejida <span>con cariño.</span></h1>
+          <p class="story-lead">¡Hola! Qué alegría tenerte por aquí.</p>
+          <p>Puntito de Amor nació de las ganas de transformar madejas de hilo en pequeños personajes con mucha personalidad. Cada figura se teje despacito, cuidando sus detalles y disfrutando el proceso.</p>
+          <p>Este espacio es una vitrina para compartir mis creaciones: animalitos, compañeros y personajes que esperan sacarte una sonrisa. Ninguno queda exactamente igual al otro, y ahí está su encanto.</p>
+          <div class="story-signoff"><span class="signoff-line"></span><span>Con cariño, <strong>la tejedora</strong> <span aria-hidden="true">♡</span></span></div>
+          <button class="button button-outline" data-goto="galeria">Conocer las figuras <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+      <div class="values-row">
+        <div><span class="value-icon">✿</span><strong>Hecho a mano</strong><small>Con tiempo y dedicación</small></div>
+        <div><span class="value-icon">♡</span><strong>Hecho con cariño</strong><small>Un detalle en cada puntada</small></div>
+        <div><span class="value-icon">✧</span><strong>Único como tú</strong><small>Pequeñas piezas irrepetibles</small></div>
+      </div>
+    </section>
+
+    <section class="page-panel content-panel" id="panel-cuidados" role="tabpanel" aria-labelledby="tab-cuidados" hidden>
+      <div class="section-heading">
+        <span class="eyebrow">Para que te acompañe mucho tiempo</span>
+        <h1>Cuidados con <span>cariño</span></h1>
+        <p>Unos mimos sencillos ayudan a que tu figura conserve su forma y suavidad.</p>
+      </div>
+      <div class="care-layout">
+        <div class="care-photo">
+          <img src="https://images.pexels.com/photos/38718821/pexels-photo-38718821.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="Colección de animalitos coloridos de crochet" loading="lazy">
+          <span class="care-note"><span>♡</span> un poquito de<br>cuidado hace magia</span>
+        </div>
+        <div class="care-list">
+          <article class="care-item"><span class="care-number">01</span><div><h2>Limpieza suave</h2><p>Limpia las manchitas con un paño húmedo y jabón neutro. Si necesita una limpieza más profunda, lávala a mano con agua fría.</p></div><span class="care-doodle" aria-hidden="true">✿</span></article>
+          <article class="care-item"><span class="care-number">02</span><div><h2>Sin retorcer</h2><p>Presiona con una toalla limpia para quitar el exceso de agua y déjala secar al aire, sobre una superficie plana.</p></div><span class="care-doodle" aria-hidden="true">☁</span></article>
+          <article class="care-item"><span class="care-number">03</span><div><h2>Un lugar tranquilo</h2><p>Guárdala lejos del sol directo y de superficies ásperas para mantener sus colores y sus puntadas bonitas.</p></div><span class="care-doodle" aria-hidden="true">♡</span></article>
+          <article class="care-item"><span class="care-number">04</span><div><h2>Con delicadeza</h2><p>Las piezas tejidas aman los abrazos suaves. Evita tirar de los hilos o de los pequeños detalles.</p></div><span class="care-doodle" aria-hidden="true">✧</span></article>
+        </div>
+      </div>
+      <p class="care-disclaimer">Consejito general: sigue siempre las indicaciones específicas de los materiales de cada pieza. <span>♡</span></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#inicio" data-goto="inicio"><span class="brand-mark" aria-hidden="true">✿</span><span class="brand-name">puntito <em>de amor</em></span></a>
+    <p>Un rinconcito para mirar, sonreír y enamorarse del crochet. <span>♡</span></p>
+    <span class="footer-copy">Diana Hernandez</span>
+  </footer>
+
+  <dialog class="lightbox" aria-label="Detalle de la figura">
+    <button class="lightbox-close" aria-label="Cerrar imagen">×</button>
+    <img class="lightbox-image" src="" alt="">
+    <div class="lightbox-caption"><strong></strong><span class="lightbox-description"></span></div>
+  </dialog>
+</body>
+</html>
